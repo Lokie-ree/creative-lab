@@ -124,7 +124,7 @@ export function ChallengeMode({
           variant="outline"
           size="sm"
           onClick={onEnterChallenge}
-          className="animate-fade-in border-[var(--lab-accent)] text-[var(--lab-accent)] hover:bg-[var(--lab-accent)]/10"
+          className="animate-fade-in border-(--lab-accent) text-(--lab-accent) hover:bg-(--lab-accent)/10"
         >
           Try a Challenge
         </Button>
@@ -144,7 +144,7 @@ export function ChallengeMode({
             variant="ghost"
             size="sm"
             onClick={onExitChallenge}
-            className="text-[var(--lab-text-muted)] hover:text-[var(--lab-text)]"
+            className="text-(--lab-text-muted) hover:text-(--lab-text)"
           >
             Exit Challenge
           </Button>

@@ -11,14 +11,14 @@ export function Navigation({ showBackButton, onBack, className }: NavigationProp
   return (
     <nav className={cn(
       'fixed top-0 left-0 right-0 z-50 p-4',
-      'bg-linear-to-b from-[var(--lab-bg)]/70 to-transparent',
+      'bg-linear-to-b from-(--lab-bg)/70 to-transparent',
       className
     )}>
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {showBackButton && onBack ? (
           <button
             onClick={onBack}
-            className="flex items-center gap-2 text-sm text-[var(--lab-ghost)] hover:text-[var(--lab-text)] transition-colors duration-150"
+            className="flex items-center gap-2 text-sm text-(--lab-ghost) hover:text-(--lab-text) transition-colors duration-150"
           >
             <ArrowLeft size={14} aria-hidden="true" />
             <span>Back to modules</span>

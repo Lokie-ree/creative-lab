@@ -162,7 +162,7 @@ export function CoordinateLabels({ range = 3 }: CoordinateLabelsProps) {
         .map((label) => (
           <span
             key={`x-${label.value}`}
-            className="absolute text-[10px] font-mono text-[var(--lab-text-dim)] -translate-x-1/2"
+            className="absolute text-[10px] font-mono text-(--lab-text-dim) -translate-x-1/2"
             style={{
               left: `${getXPosition(label.value)}%`,
               bottom: '4px',
@@ -178,7 +178,7 @@ export function CoordinateLabels({ range = 3 }: CoordinateLabelsProps) {
         .map((label) => (
           <span
             key={`y-${label.value}`}
-            className="absolute text-[10px] font-mono text-[var(--lab-text-dim)] -translate-y-1/2"
+            className="absolute text-[10px] font-mono text-(--lab-text-dim) -translate-y-1/2"
             style={{
               left: '4px',
               top: `${getYPosition(label.value)}%`,
@@ -190,7 +190,7 @@ export function CoordinateLabels({ range = 3 }: CoordinateLabelsProps) {
 
       {/* Origin label */}
       <span
-        className="absolute text-[10px] font-mono text-[var(--lab-text-dim)]"
+        className="absolute text-[10px] font-mono text-(--lab-text-dim)"
         style={{
           left: `${getXPosition(0)}%`,
           bottom: '4px',

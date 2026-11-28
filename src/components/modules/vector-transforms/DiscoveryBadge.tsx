@@ -86,8 +86,8 @@ export function DiscoveryBadge({
       ref={badgeRef}
       className={cn(
         'inline-flex items-center gap-2 px-4 py-2 rounded-full',
-        'bg-[var(--lab-accent)]/20 border border-[var(--lab-accent)]',
-        'text-sm font-medium text-[var(--lab-accent)]',
+        'bg-(--lab-accent)/20 border border-(--lab-accent)',
+        'text-sm font-medium text-(--lab-accent)',
         className
       )}
       role="status"
