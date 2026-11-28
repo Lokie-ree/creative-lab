@@ -11,7 +11,7 @@ Update this file whenever a doc is added, renamed, archived, or deleted.
 
 | File | Role | Update trigger | Authority |
 |------|------|----------------|-----------|
-| `CLAUDE.md` | Agent instructions — architecture, commands, design system, current state, outstanding work | After every significant build session | Highest |
+| `CLAUDE.md` | Agent instructions — architecture, commands, design system (status moved to `docs/status.md`) | After every significant build session | Highest |
 | `VISION.md` | Career positioning, audience, guiding principles | When project direction changes | High |
 | `README.md` | Human-facing project summary | When project name/purpose changes | Low |
 
@@ -141,4 +141,4 @@ These live next to the code they describe. They are the highest-authority record
 When a new module is created, add rows to:
 1. This doc-map (under `docs/modules/` and `src/` sections)
 2. `docs/design/README.md` module status table
-3. CLAUDE.md "Modules" list under "Current State"
+3. `docs/status.md` "Modules" list under "Current State"
