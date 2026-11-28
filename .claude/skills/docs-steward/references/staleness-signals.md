@@ -45,7 +45,7 @@ The same fact (module status, design token, file path, guide state list) stated 
 - Look for design token values in both CLAUDE.md and `docs/design/README.md`.
 - Look for outstanding work lists in both CLAUDE.md and `docs/MARCH_AUDIT.md`.
 
-**Fix:** Designate one doc as authoritative (see hierarchy). Make the other doc reference it: "See CLAUDE.md § Outstanding Work for the canonical list." Remove the duplicate content.
+**Fix:** Designate one doc as authoritative (see hierarchy). Make the other doc reference it: "See docs/status.md § Outstanding Work for the canonical list." Remove the duplicate content.
 
 ---
 
@@ -88,7 +88,7 @@ A design spec or plan that was written for a feature that has since been redesig
 
 ## Signal 7: Outstanding Work Item Already Resolved
 
-An item in CLAUDE.md "Outstanding Work" or `docs/MARCH_AUDIT.md` that has actually been fixed.
+An item in `docs/status.md` "Outstanding Work" or `docs/MARCH_AUDIT.md` that has actually been fixed.
 
 **How to detect:**
 - For each open item, check the relevant source file to see if the issue still exists.

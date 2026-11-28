@@ -89,7 +89,7 @@ Grade 8 Geometry (8.G.B.7–8). All 4 phases shipped. Phase 1: visual proof via 
 
 ## Outstanding work
 
-**Canonical list:** [CLAUDE.md § Outstanding Work](../../CLAUDE.md#outstanding-work). Summary below.
+**Canonical list:** [docs/status.md § Outstanding Work](../status.md#outstanding-work). Summary below.
 
 ### Rigid Motions — Complete
 

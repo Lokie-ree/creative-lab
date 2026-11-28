@@ -1,6 +1,6 @@
 ---
 name: docs-steward
-description: "Use when auditing, pruning, updating, or restructuring project documentation — 'update the docs', 'is CLAUDE.md current?', 'prune stale docs', 'the docs are out of sync', 'archive this spec', 'what docs need updating?', 'CLAUDE.md is getting chunky', 'run the docs steward' — and as the documentation-sync pass of a session close: after an implementation lands or before a PR is opened, run this to update status fields, check off plan tasks, and sync CLAUDE.md's Current State. This skill owns only the docs slice of a wrap-up; branch, commit, push, and PR mechanics belong to the ship skill."
+description: "Use when auditing, pruning, updating, or restructuring project documentation — 'update the docs', 'is CLAUDE.md current?', 'prune stale docs', 'the docs are out of sync', 'archive this spec', 'what docs need updating?', 'CLAUDE.md is getting chunky', 'run the docs steward' — and as the documentation-sync pass of a session close: after an implementation lands or before a PR is opened, run this to update status fields, check off plan tasks, and sync docs/status.md (Current State). This skill owns only the docs slice of a wrap-up; branch, commit, push, and PR mechanics belong to the ship skill."
 ---
 
 # Docs Steward
@@ -19,7 +19,7 @@ Load `references/doc-map.md` to understand the full documentation structure, the
 
 Run this skill in any of these situations:
 
-1. **Post-implementation** — After a build session completes, update status fields, archive completed plans, and sync CLAUDE.md's "Current State" section.
+1. **Post-implementation** — After a build session completes, update status fields, archive completed plans, and sync the "Current State" section of `docs/status.md`.
 2. **Pre-PR** — Before creating any pull request, verify docs reflect the work being merged: plan tasks checked, CLAUDE.md current state updated, no stale outstanding items.
 3. **Pre-planning** — Before writing a new spec or plan, verify no existing doc already covers the ground.
 4. **Explicit audit request** — User says "audit the docs", "prune stale docs", or "what's out of date?"
@@ -35,12 +35,12 @@ Run this skill in any of these situations:
 
 After a build session, run this checklist in order:
 
-**a. CLAUDE.md — Current State section**
+**a. `docs/status.md` — Current State section**
 - Update the "Last updated" date.
 - Update the module's status line (e.g., "Implemented" → "Complete").
 - Move any resolved items from "Outstanding Work" to the appropriate resolved/archived section.
 - Add new outstanding items discovered during the build.
-- Verify the module list in `src/config/modules.ts` matches what CLAUDE.md describes.
+- Verify the module list in `src/config/modules.ts` matches what `docs/status.md` describes.
 
 **b. Module ARCHITECTURE.md**
 - If a new module reached a stable milestone, create or update `src/components/modules/<name>/ARCHITECTURE.md`.
@@ -68,8 +68,8 @@ Before creating a pull request:
 
 1. Run `git log --oneline -20` to understand what this branch adds/changes.
 2. For each plan file touched by this branch, verify uncompleted tasks match what's actually left — mark any tasks completed by this branch with `[x]`.
-3. Update CLAUDE.md "Current State" to reflect the work being merged (module status, last-updated date).
-4. Scan CLAUDE.md "Outstanding Work" for items resolved by this PR — strike through or remove them.
+3. Update `docs/status.md` "Current State" to reflect the work being merged (module status, last-updated date).
+4. Scan `docs/status.md` "Outstanding Work" for items resolved by this PR — strike through or remove them.
 5. If the PR introduces a new module milestone, check whether an `ARCHITECTURE.md` needs creating or updating.
 6. Report what was updated before asking the user to proceed with the PR.
 
@@ -160,7 +160,7 @@ When a new module is added to the project:
 1. Add an entry to `src/config/modules.ts`.
 2. Create `docs/modules/<name>/` with at minimum a `prd.md`.
 3. Add the module to the status table in `docs/design/README.md`.
-4. Add a one-line entry under "Modules" in CLAUDE.md's "Current State" section.
+4. Add a one-line entry under "Modules" in the "Current State" section of `docs/status.md`.
 5. Update `docs/README.md` if the module changes the planning pipeline or adds a new doc category.
 
 ---
@@ -169,8 +169,8 @@ When a new module is added to the project:
 
 CLAUDE.md is the agent-facing source of truth. Keep it accurate by following these rules:
 
-- **"Current State" section** — Update after every significant build session. Date it.
-- **"Outstanding Work" section** — Add items as they're discovered; strike through or remove when resolved. Never let it become a graveyard of stale items.
+- **"Current State" section** (now in `docs/status.md`) — Update after every significant build session. Date it.
+- **"Outstanding Work" section** (now in `docs/status.md`) — Add items as they're discovered; strike through or remove when resolved. Never let it become a graveyard of stale items.
 - **Module list** — Each module gets one status line. Status vocabulary: `Placeholder` → `Implemented` → `Complete`.
 - **Design system** — Only update when tokens, fonts, or utility classes actually change.
 - **No duplication** — If a fact lives in an `ARCHITECTURE.md`, CLAUDE.md should reference it, not repeat it.
@@ -179,7 +179,7 @@ CLAUDE.md is the agent-facing source of truth. Keep it accurate by following the
 
 ## Authority Hierarchy
 
-When two docs conflict, the more specific and more recently updated doc wins — with one exception: CLAUDE.md's "Current State" section is always authoritative for module status. Resolve conflicts by updating the lower-authority doc to match, not by editing CLAUDE.md to match a stale spec.
+When two docs conflict, the more specific and more recently updated doc wins — with one exception: the "Current State" section of `docs/status.md` is always authoritative for module status. Resolve conflicts by updating the lower-authority doc to match, not by editing `docs/status.md` to match a stale spec.
 
 | Authority | Document |
 |-----------|----------|
