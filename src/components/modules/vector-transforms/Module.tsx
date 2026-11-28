@@ -236,7 +236,7 @@ export function Module({ isVisible = true, onComplete: _onComplete }: ModuleProp
       className={cn(
         'flex flex-col lg:flex-row items-center lg:items-start justify-center',
         'gap-6 p-4 lg:p-8 min-h-screen',
-        'bg-[var(--lab-bg)]'
+        'bg-(--lab-bg)'
       )}
     >
       {/* Main visualization area */}

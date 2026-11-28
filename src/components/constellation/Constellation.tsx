@@ -68,16 +68,16 @@ export function Constellation({
   const recommendedId = getRecommendedModule(courseModules, getModuleProgress)
 
   if (!course) {
-    return <div className="text-[var(--lab-text)]">Course not found</div>
+    return <div className="text-(--lab-text)">Course not found</div>
   }
 
   return (
-    <div className="flex flex-col h-dvh bg-[var(--lab-bg)]">
+    <div className="flex flex-col h-dvh bg-(--lab-bg)">
       {/* Header row */}
       <div className="flex items-center px-4 h-12 shrink-0">
         <button
           onClick={onBack}
-          className="flex items-center gap-2 min-h-[44px] px-2 text-[var(--lab-ghost)] hover:text-[var(--lab-text)] transition-colors duration-150"
+          className="flex items-center gap-2 min-h-[44px] px-2 text-(--lab-ghost) hover:text-(--lab-text) transition-colors duration-150"
         >
           <ArrowLeft className="w-5 h-5" />
           <span className="lab-silk lab-display-font">Courses</span>
@@ -90,7 +90,7 @@ export function Constellation({
           <h1 className="lab-display-font text-2xl md:text-3xl font-semibold text-(--lab-text) mb-2">
             {course.name}
           </h1>
-          <p className="text-[var(--lab-ghost)] text-sm lab-silk lab-display-font">Select a module</p>
+          <p className="text-(--lab-ghost) text-sm lab-silk lab-display-font">Select a module</p>
         </div>
 
       {/* Module constellation - hybrid layout */}
@@ -146,8 +146,8 @@ export function Constellation({
                       // Desktop: horizontal connector
                       'md:w-8 md:h-px',
                       isCompleted
-                        ? 'bg-[var(--lab-accent)] animate-ring-pulse'
-                        : 'bg-[var(--lab-border)]'
+                        ? 'bg-(--lab-accent) animate-ring-pulse'
+                        : 'bg-(--lab-border)'
                     )}
                   />
                 )}

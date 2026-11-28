@@ -36,8 +36,8 @@ export function CourseNode({ course, onClick }: CourseNodeProps) {
           'relative w-24 h-24 rounded flex items-center justify-center',
           'border transition-all duration-150',
           hasModules
-            ? 'cursor-pointer border-[var(--lab-border)] group-hover:border-[var(--lab-accent)]'
-            : 'cursor-not-allowed opacity-40 border-[var(--lab-border)]'
+            ? 'cursor-pointer border-(--lab-border) group-hover:border-(--lab-accent)'
+            : 'cursor-not-allowed opacity-40 border-(--lab-border)'
         )}
       >
         {/* Segment arc for progress */}
@@ -48,7 +48,7 @@ export function CourseNode({ course, onClick }: CourseNodeProps) {
         />
 
         {/* Icon */}
-        <span className="text-2xl font-mono text-[var(--lab-accent)]">
+        <span className="text-2xl font-mono text-(--lab-accent)">
           {course.icon}
         </span>
       </div>
@@ -60,14 +60,14 @@ export function CourseNode({ course, onClick }: CourseNodeProps) {
 
       {/* Module count */}
       {hasModules && (
-        <span className="text-xs text-[var(--lab-ghost)] lab-silk lab-display-font">
+        <span className="text-xs text-(--lab-ghost) lab-silk lab-display-font">
           {progress.completed}/{progress.total} modules
         </span>
       )}
 
       {/* Coming soon */}
       {!hasModules && (
-        <span className="text-xs text-[var(--lab-ghost)] lab-silk lab-display-font">
+        <span className="text-xs text-(--lab-ghost) lab-silk lab-display-font">
           Coming soon
         </span>
       )}

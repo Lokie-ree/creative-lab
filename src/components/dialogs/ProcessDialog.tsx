@@ -90,7 +90,7 @@ export function ProcessDialog({ open, onOpenChange, moduleId }: ProcessDialogPro
           <DialogTitle className="lab-display-font text-2xl font-semibold text-(--lab-text)">
             Design Process
           </DialogTitle>
-          <p className="text-[var(--lab-text-muted)] mt-1">
+          <p className="text-(--lab-text-muted) mt-1">
             {content.subtitle}
           </p>
         </DialogHeader>
@@ -98,7 +98,7 @@ export function ProcessDialog({ open, onOpenChange, moduleId }: ProcessDialogPro
         <div className="space-y-6 py-4">
           <section>
             <div className="flex items-center gap-2 mb-3">
-              <Target className="w-4 h-4 text-[var(--lab-accent)]" />
+              <Target className="w-4 h-4 text-(--lab-accent)" />
               <h3 className="lab-silk lab-display-font font-bold text-(--lab-text)">
                 The Challenge
               </h3>
@@ -114,7 +114,7 @@ export function ProcessDialog({ open, onOpenChange, moduleId }: ProcessDialogPro
 
           <section>
             <div className="flex items-center gap-2 mb-3">
-              <Rocket className="w-4 h-4 text-[var(--lab-accent)]" />
+              <Rocket className="w-4 h-4 text-(--lab-accent)" />
               <h3 className="lab-silk lab-display-font font-bold text-(--lab-text)">
                 The Opportunity
               </h3>
@@ -135,7 +135,7 @@ export function ProcessDialog({ open, onOpenChange, moduleId }: ProcessDialogPro
 
           <section>
             <div className="flex items-center gap-2 mb-3">
-              <Calendar className="w-4 h-4 text-[var(--lab-accent)]" />
+              <Calendar className="w-4 h-4 text-(--lab-accent)" />
               <h3 className="lab-silk lab-display-font font-bold text-(--lab-text)">
                 The Timeline
               </h3>
@@ -157,7 +157,7 @@ export function ProcessDialog({ open, onOpenChange, moduleId }: ProcessDialogPro
 
           <section>
             <div className="flex items-center gap-2 mb-3">
-              <Lightbulb className="w-4 h-4 text-[var(--lab-accent)]" />
+              <Lightbulb className="w-4 h-4 text-(--lab-accent)" />
               <h3 className="lab-silk lab-display-font font-bold text-(--lab-text)">
                 Pedagogical Decisions
               </h3>
@@ -176,7 +176,7 @@ export function ProcessDialog({ open, onOpenChange, moduleId }: ProcessDialogPro
           </section>
 
           <section>
-            <h3 className="text-sm font-semibold text-[var(--lab-accent)] uppercase tracking-wide mb-3">
+            <h3 className="text-sm font-semibold text-(--lab-accent) uppercase tracking-wide mb-3">
               What I'd Do Next
             </h3>
             <ul className="space-y-2">

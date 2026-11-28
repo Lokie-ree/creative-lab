@@ -120,14 +120,14 @@ function MatrixSlider({
     >
       {/* Label and value */}
       <div className="flex justify-between items-center gap-2 text-xs sm:text-sm">
-        <label className="text-[var(--lab-text-muted)] font-mono">
+        <label className="text-(--lab-text-muted) font-mono">
           {label}
         </label>
         <span
           ref={valueRef}
           className={cn(
             'font-mono tabular-nums',
-            disabled ? 'text-[var(--lab-text-muted)]' : 'text-[var(--lab-accent)]'
+            disabled ? 'text-(--lab-text-muted)' : 'text-(--lab-accent)'
           )}
         >
           {value.toFixed(1)}
@@ -201,13 +201,13 @@ export function MatrixControlPanel({
   return (
     <div
       className={cn(
-        'bg-black/60 backdrop-blur-sm border border-[var(--lab-border)] rounded-xl p-4',
+        'bg-black/60 backdrop-blur-sm border border-(--lab-border) rounded-xl p-4',
         'max-w-[320px] w-full',
         className
       )}
     >
       {/* Optional title */}
-      <h3 className="text-sm font-medium text-[var(--lab-text)] mb-4 text-center">
+      <h3 className="text-sm font-medium text-(--lab-text) mb-4 text-center">
         Transformation Matrix
       </h3>
 
@@ -252,7 +252,7 @@ export function MatrixControlPanel({
 
       {/* Unlock hint (when not yet unlocked) */}
       {!isUnlocked && (
-        <p className="text-[10px] text-[var(--lab-text-dim)] text-center mb-3">
+        <p className="text-[10px] text-(--lab-text-dim) text-center mb-3">
           Adjust diagonal sliders to unlock more controls
         </p>
       )}
@@ -287,7 +287,7 @@ export function MatrixDisplay({ matrix, className }: MatrixDisplayProps) {
   return (
     <div
       className={cn(
-        'font-mono text-sm text-[var(--lab-text)]',
+        'font-mono text-sm text-(--lab-text)',
         'flex items-center gap-1',
         className
       )}

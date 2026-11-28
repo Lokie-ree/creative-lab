@@ -86,11 +86,11 @@ export function CelebrationModal({
     const base = "px-4 py-3 rounded-lg font-medium transition-colors"
     switch (variant) {
       case "primary":
-        return `${base} bg-[var(--lab-accent)] text-[var(--lab-bg)] hover:bg-[var(--lab-accent-hover)]`
+        return `${base} bg-(--lab-accent) text-(--lab-bg) hover:bg-(--lab-accent-hover)`
       case "ghost":
-        return `${base} text-[var(--lab-text-muted)] hover:text-[var(--lab-text)]`
+        return `${base} text-(--lab-text-muted) hover:text-(--lab-text)`
       default:
-        return `${base} border border-[var(--lab-border)] text-[var(--lab-text-muted)] hover:border-[var(--lab-border-muted)] hover:text-[var(--lab-text)]`
+        return `${base} border border-(--lab-border) text-(--lab-text-muted) hover:border-(--lab-border-muted) hover:text-(--lab-text)`
     }
   }
 
@@ -100,15 +100,15 @@ export function CelebrationModal({
     <div className="fixed inset-0 flex items-center justify-center z-50 pointer-events-none">
       <div
         ref={containerRef}
-        className="bg-[var(--lab-bg)]/95 backdrop-blur-lg border border-[var(--lab-accent)]/30 rounded-2xl p-8 max-w-md mx-4 pointer-events-auto shadow-[0_0_60px_rgba(200,228,76,0.2)]"
+        className="bg-(--lab-bg)/95 backdrop-blur-lg border border-(--lab-accent)/30 rounded-2xl p-8 max-w-md mx-4 pointer-events-auto shadow-[0_0_60px_rgba(200,228,76,0.2)]"
       >
         {/* Header */}
         <div className="text-center mb-6">
-          <div className="text-[var(--lab-accent)] text-sm uppercase tracking-widest mb-2">
+          <div className="text-(--lab-accent) text-sm uppercase tracking-widest mb-2">
             {title}
           </div>
           {subtitle && (
-            <div className="text-[var(--lab-text)] text-xl font-medium">{subtitle}</div>
+            <div className="text-(--lab-text) text-xl font-medium">{subtitle}</div>
           )}
         </div>
 
