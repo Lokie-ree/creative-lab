@@ -50,12 +50,12 @@ function MatrixNotation({ matrix, className }: MatrixNotationProps) {
   return (
     <div
       className={cn(
-        'font-mono text-lg text-[var(--lab-text)] flex items-center gap-1',
+        'font-mono text-lg text-(--lab-text) flex items-center gap-1',
         className
       )}
     >
       {/* Left bracket */}
-      <div className="flex flex-col text-2xl text-[var(--lab-text-muted)]">
+      <div className="flex flex-col text-2xl text-(--lab-text-muted)">
         <span>⌈</span>
         <span>⌊</span>
       </div>
@@ -63,25 +63,25 @@ function MatrixNotation({ matrix, className }: MatrixNotationProps) {
       {/* Matrix entries */}
       <div className="flex flex-col gap-1 px-2">
         <div className="flex gap-4">
-          <span className="w-12 text-right text-[var(--lab-accent)]">
+          <span className="w-12 text-right text-(--lab-accent)">
             {displayMatrix.a11.toFixed(1)}
           </span>
-          <span className="w-12 text-right text-[var(--lab-accent)]">
+          <span className="w-12 text-right text-(--lab-accent)">
             {displayMatrix.a12.toFixed(1)}
           </span>
         </div>
         <div className="flex gap-4">
-          <span className="w-12 text-right text-[var(--lab-accent)]">
+          <span className="w-12 text-right text-(--lab-accent)">
             {displayMatrix.a21.toFixed(1)}
           </span>
-          <span className="w-12 text-right text-[var(--lab-accent)]">
+          <span className="w-12 text-right text-(--lab-accent)">
             {displayMatrix.a22.toFixed(1)}
           </span>
         </div>
       </div>
 
       {/* Right bracket */}
-      <div className="flex flex-col text-2xl text-[var(--lab-text-muted)]">
+      <div className="flex flex-col text-2xl text-(--lab-text-muted)">
         <span>⌉</span>
         <span>⌋</span>
       </div>
@@ -104,13 +104,13 @@ function EntryExplanations({ matrix, transformationType }: EntryExplanationsProp
 
   return (
     <div className="space-y-2">
-      <h4 className="text-sm font-medium text-[var(--lab-text)]">
+      <h4 className="text-sm font-medium text-(--lab-text)">
         What each entry does:
       </h4>
-      <ul className="space-y-1 text-sm text-[var(--lab-text-muted)]">
+      <ul className="space-y-1 text-sm text-(--lab-text-muted)">
         {explanations.map((exp) => (
           <li key={exp.entry} className="flex items-start gap-2">
-            <span className="font-mono text-[var(--lab-accent)]">
+            <span className="font-mono text-(--lab-accent)">
               {exp.entry} = {exp.value}:
             </span>
             <span>{exp.explanation}</span>
@@ -210,7 +210,7 @@ export function RevealPanel({
         ref={panelRef}
         className={cn(
           'relative z-10 w-[90vw] max-w-[400px]',
-          'bg-[var(--lab-surface)] border border-[var(--lab-border)]',
+          'bg-(--lab-surface) border border-(--lab-border)',
           'rounded-xl p-6 shadow-2xl'
         )}
         role="dialog"
@@ -221,13 +221,13 @@ export function RevealPanel({
         <div className="text-center mb-6">
           <h2
             id="reveal-title"
-            className="text-xl font-semibold text-[var(--lab-text)]"
+            className="text-xl font-semibold text-(--lab-text)"
           >
             Perfect Match
           </h2>
-          <p className="text-sm text-[var(--lab-text-muted)] mt-1">
+          <p className="text-sm text-(--lab-text-muted) mt-1">
             You created a{' '}
-            <span className="text-[var(--lab-accent)]">{typeLabel} Matrix</span>
+            <span className="text-(--lab-accent)">{typeLabel} Matrix</span>
           </p>
         </div>
 
@@ -245,7 +245,7 @@ export function RevealPanel({
         </div>
 
         {/* Summary */}
-        <p className="text-sm text-[var(--lab-text)] text-center mb-6 italic">
+        <p className="text-sm text-(--lab-text) text-center mb-6 italic">
           "{summary}"
         </p>
 
@@ -254,14 +254,14 @@ export function RevealPanel({
           <Button
             variant="default"
             onClick={onTryAnother}
-            className="flex-1 bg-[var(--lab-accent)] hover:bg-[var(--lab-accent-hover)] text-black"
+            className="flex-1 bg-(--lab-accent) hover:bg-(--lab-accent-hover) text-black"
           >
             Try Another
           </Button>
           <Button
             variant="outline"
             onClick={onKeepExploring}
-            className="flex-1 border-[var(--lab-accent)] text-[var(--lab-accent)] hover:bg-[var(--lab-accent)]/10"
+            className="flex-1 border-(--lab-accent) text-(--lab-accent) hover:bg-(--lab-accent)/10"
           >
             Keep Exploring
           </Button>

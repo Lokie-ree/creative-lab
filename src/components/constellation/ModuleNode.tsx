@@ -70,7 +70,7 @@ export function ModuleNode({
       )}
 
       {/* Domain label */}
-      <span className="text-xs text-[var(--lab-ghost)] uppercase tracking-wider lab-display-font">
+      <span className="text-xs text-(--lab-ghost) uppercase tracking-wider lab-display-font">
         {module.domain}
       </span>
 
@@ -79,9 +79,9 @@ export function ModuleNode({
         className={cn(
           'text-sm font-medium transition-colors duration-150 max-w-[120px] text-center',
           status === 'completed'
-            ? 'text-[var(--lab-accent)]'
-            : 'text-[var(--lab-text)]',
-          !isComingSoon && 'group-hover:text-[var(--lab-accent)]'
+            ? 'text-(--lab-accent)'
+            : 'text-(--lab-text)',
+          !isComingSoon && 'group-hover:text-(--lab-accent)'
         )}
       >
         {module.title}
@@ -89,7 +89,7 @@ export function ModuleNode({
 
       {/* Coming soon */}
       {isComingSoon && (
-        <span className="text-xs text-[var(--lab-ghost)] lab-silk lab-display-font">
+        <span className="text-xs text-(--lab-ghost) lab-silk lab-display-font">
           Coming soon
         </span>
       )}

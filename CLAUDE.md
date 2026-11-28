@@ -118,8 +118,7 @@ Warm matte faceplate, phosphor green accent, silk-screened labels, scored divide
 
 ### Tailwind CSS 4
 - Spacing: `p-2`, `gap-3`, `m-4` (standard scale)
-- Colors: `bg-(--lab-bg)`, `text-(--lab-accent)` (parentheses syntax, not `bg-[var(--lab-accent)]`)
-- Fonts: `lab-display-font`, `lab-data-font` (utility classes, not inline `font-[family-name:...]`)
+- Colors: `bg-(--lab-bg)`, `text-(--lab-accent)`. Fonts: `lab-display-font`, `lab-data-font`. `pnpm lint` rejects `-[var(--…)]` and `font-[family-name:…]`.
 - Responsive: `text-sm sm:text-base md:text-lg` (mobile-first)
 - Silk-screen labels: `lab-silk lab-display-font` (+ override size/tracking as needed)
 
@@ -130,7 +129,7 @@ Warm matte faceplate, phosphor green accent, silk-screened labels, scored divide
 - 60fps animations or instant—no jank
 - R3F for continuous/synchronized motion, SVG for static/simple
 
-**Palette is complete — no hardcoded cyan, no raw gray-* classes anywhere in `src/`.** All journey screens (hero, CourseHub, Constellation, Navigation) use lab tokens.
+**No hardcoded cyan, no raw gray-* classes in `src/`** — `pnpm lint` enforces it everywhere except `src/components/ui/`, where `grid-pattern.tsx` and `slider.tsx` still use `gray-*` pending a token choice.
 
 ## Pedagogy
 

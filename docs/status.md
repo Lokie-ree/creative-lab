@@ -27,7 +27,7 @@ The app is positioned as "IVLA STEM Club" — student-facing. The hero shows "IV
 - All text uses lab tokens — no raw `gray-*` or `text-white` anywhere in the journey.
 - CourseHub and Constellation use a consistent 2-row layout: `h-12 shrink-0` header (back button in flow) + `flex-1 justify-center` content area (`h-dvh`).
 - CourseNode shape consistency: `SegmentArc` always renders; `total === 0` shows a dashed ghost circle so all nodes are circular.
-- `Navigation.tsx` uses `from-[var(--lab-bg)]/70` gradient and lab text tokens.
+- `Navigation.tsx` uses `from-(--lab-bg)/70` gradient and lab text tokens.
 
 ### Module skeleton
 Reusable hooks in `src/lib/skeleton/` (useModuleFlow, useStageUnlock, useChallengeAssist, useAccessibility, useErrorRecovery, useModuleAnalytics). `useAccessibility` now consumed by DilationsModule (screen reader announcements + haptic). Other hooks not yet used — rigid-motions built its own `useRigidMotionsState` hook directly.

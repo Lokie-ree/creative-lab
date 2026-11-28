@@ -79,8 +79,8 @@ export function Tooltip({
       ref={tooltipRef}
       className={cn(
         'absolute z-30 px-3 py-2 rounded-md',
-        'bg-[var(--lab-surface-elevated)] border border-[var(--lab-accent)]/50',
-        'text-xs text-[var(--lab-text)]',
+        'bg-(--lab-surface-elevated) border border-(--lab-accent)/50',
+        'text-xs text-(--lab-text)',
         'shadow-lg',
         className
       )}
@@ -91,7 +91,7 @@ export function Tooltip({
       {/* Arrow pointer */}
       <div
         className={cn(
-          'absolute w-2 h-2 bg-[var(--lab-surface-elevated)] border-[var(--lab-accent)]/50',
+          'absolute w-2 h-2 bg-(--lab-surface-elevated) border-(--lab-accent)/50',
           'transform rotate-45',
           position === 'top' && '-bottom-1 left-1/2 -translate-x-1/2 border-b border-r',
           position === 'bottom' && '-top-1 left-1/2 -translate-x-1/2 border-t border-l'
@@ -152,14 +152,14 @@ export function HintSystem({
           variant="ghost"
           size="sm"
           onClick={handleShowHint}
-          className="text-[var(--lab-text-dim)] hover:text-[var(--lab-text)] flex items-center gap-2"
+          className="text-(--lab-text-dim) hover:text-(--lab-text) flex items-center gap-2"
         >
           <Lightbulb className="h-4 w-4" />
           Show Hint
         </Button>
       ) : (
-        <div className="flex items-start gap-2 text-sm text-[var(--lab-text-dim)]">
-          <Lightbulb className="h-4 w-4 mt-0.5 text-[var(--lab-accent)]" />
+        <div className="flex items-start gap-2 text-sm text-(--lab-text-dim)">
+          <Lightbulb className="h-4 w-4 mt-0.5 text-(--lab-accent)" />
           <span>{hintText}</span>
         </div>
       )}
@@ -316,15 +316,15 @@ export function ExplorePrompt({
     <div
       ref={promptRef}
       className={cn(
-        'bg-[var(--lab-surface)]/80 backdrop-blur-sm',
-        'border border-[var(--lab-border)] rounded-xl',
+        'bg-(--lab-surface)/80 backdrop-blur-sm',
+        'border border-(--lab-border) rounded-xl',
         'px-4 py-3 text-center',
         className
       )}
     >
-      <p className="text-sm text-[var(--lab-text)]">{text}</p>
+      <p className="text-sm text-(--lab-text)">{text}</p>
       {subtext && (
-        <p className="text-xs text-[var(--lab-text-muted)] mt-1">{subtext}</p>
+        <p className="text-xs text-(--lab-text-muted) mt-1">{subtext}</p>
       )}
     </div>
   )

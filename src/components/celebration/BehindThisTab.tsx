@@ -18,7 +18,7 @@ function CopyLayout({ copy }: { copy: typeof SINEWAVE_COPY.behindThis }) {
             {copy.approach.title}
           </h4>
         </div>
-        <div className="space-y-2 text-sm text-[var(--lab-text-muted)]">
+        <div className="space-y-2 text-sm text-(--lab-text-muted)">
           {copy.approach.points.map((point, idx) => (
             <p key={idx}>{point}</p>
           ))}
@@ -46,7 +46,7 @@ function CopyLayout({ copy }: { copy: typeof SINEWAVE_COPY.behindThis }) {
         <p className="text-sm text-(--lab-text-muted) italic">
           {copy.build.note}
         </p>
-        <ul className="mt-2 space-y-1 text-sm text-[var(--lab-text-muted)]">
+        <ul className="mt-2 space-y-1 text-sm text-(--lab-text-muted)">
           {copy.build.features.map((feature, idx) => (
             <li key={idx}>• {feature}</li>
           ))}
@@ -60,7 +60,7 @@ function CopyLayout({ copy }: { copy: typeof SINEWAVE_COPY.behindThis }) {
             {copy.designDecisions.title}
           </h4>
         </div>
-        <ul className="space-y-2 text-sm text-[var(--lab-text-muted)]">
+        <ul className="space-y-2 text-sm text-(--lab-text-muted)">
           {copy.designDecisions.points.map((point, idx) => (
             <li key={idx}>• {point}</li>
           ))}

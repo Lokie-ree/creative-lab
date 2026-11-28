@@ -23,10 +23,10 @@ interface ProximityFeedbackProps {
  * Color mapping for proximity levels
  */
 const LEVEL_COLORS: Record<ProximityLevel, string> = {
-  far: 'text-[var(--lab-text-muted)]',
-  medium: 'text-[var(--lab-text)]',
-  close: 'text-[var(--lab-accent)]',
-  matched: 'text-[var(--lab-accent)]',
+  far: 'text-(--lab-text-muted)',
+  medium: 'text-(--lab-text)',
+  close: 'text-(--lab-accent)',
+  matched: 'text-(--lab-accent)',
 }
 
 /**
@@ -87,13 +87,13 @@ interface ChallengeHeaderProps {
 export function ChallengeHeader({ challengeName, className }: ChallengeHeaderProps) {
   return (
     <div className={cn('text-center', className)}>
-      <p className="text-xs text-[var(--lab-text-dim)] uppercase tracking-wide mb-1">
+      <p className="text-xs text-(--lab-text-dim) uppercase tracking-wide mb-1">
         Challenge
       </p>
-      <h3 className="text-sm font-medium text-[var(--lab-text)]">
+      <h3 className="text-sm font-medium text-(--lab-text)">
         {challengeName}
       </h3>
-      <p className="text-xs text-[var(--lab-text-muted)] mt-1">
+      <p className="text-xs text-(--lab-text-muted) mt-1">
         Match the dashed target vector
       </p>
     </div>

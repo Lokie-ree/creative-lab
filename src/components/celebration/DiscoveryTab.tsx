@@ -23,7 +23,7 @@ function TransformChip({ params }: { params: TransformationParams }) {
     label = `Dilate k=${params.k}`
   }
   return (
-    <span className="inline-flex items-center px-2 py-0.5 border border-[var(--lab-border)] rounded text-sm lab-data-font text-[var(--lab-text)]">
+    <span className="inline-flex items-center px-2 py-0.5 border border-(--lab-border) rounded text-sm lab-data-font text-(--lab-text)">
       {label}
     </span>
   )
@@ -65,7 +65,7 @@ function RigidMotionsDiscovery({ completedSequence }: { completedSequence: Trans
       </p>
 
       {/* Completion summary */}
-      <p className="text-center text-[var(--lab-text-muted)] text-sm">{completionCopy}</p>
+      <p className="text-center text-(--lab-text-muted) text-sm">{completionCopy}</p>
     </div>
   )
 }
@@ -187,7 +187,7 @@ export function DiscoveryTab({ values, skipped, moduleId, completedSequence }: D
     }
     return (
       <div className="text-center py-8">
-        <p className="text-[var(--lab-text-muted)] text-lg">
+        <p className="text-(--lab-text-muted) text-lg">
           Complete the challenge to see your results
         </p>
       </div>
@@ -197,7 +197,7 @@ export function DiscoveryTab({ values, skipped, moduleId, completedSequence }: D
   if (skipped || !values) {
     return (
       <div className="text-center py-8">
-        <p className="text-[var(--lab-text-muted)] text-lg">
+        <p className="text-(--lab-text-muted) text-lg">
           Complete the challenge to see your results
         </p>
       </div>
@@ -248,7 +248,7 @@ export function DiscoveryTab({ values, skipped, moduleId, completedSequence }: D
       </div>
 
       {/* Understanding summary */}
-      <div className="text-center text-[var(--lab-text-muted)] text-sm">
+      <div className="text-center text-(--lab-text-muted) text-sm">
         <p>Amplitude controls how far from center.</p>
         <p>Frequency controls how fast it spins.</p>
       </div>

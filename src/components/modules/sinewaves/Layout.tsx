@@ -34,7 +34,7 @@ export function InstrumentLayout({
     <div
       className={cn(
         'relative grid h-dvh w-screen overflow-hidden',
-        'bg-(--lab-bg) font-[family-name:var(--font-body)]',
+        'bg-(--lab-bg) lab-display-font',
         // Mobile: 6-row layout (all elements visible), scored dividers via gap-0 + borders
         'grid-rows-[auto_auto_auto_1fr_auto_auto] gap-0',
         // Desktop: 4-row layout with side-by-side readouts

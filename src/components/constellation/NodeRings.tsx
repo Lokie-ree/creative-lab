@@ -44,8 +44,8 @@ export function NodeRings({ status, progress, isRecommended, className }: NodeRi
         className={cn(
           'transition-colors duration-150',
           isActive || isRecommended
-            ? 'stroke-[var(--lab-accent)]'
-            : 'stroke-[var(--lab-border)]'
+            ? 'stroke-(--lab-accent)'
+            : 'stroke-(--lab-border)'
         )}
       />
 
@@ -76,10 +76,10 @@ export function NodeRings({ status, progress, isRecommended, className }: NodeRi
         className={cn(
           'transition-all duration-150',
           isCompleted
-            ? 'fill-[var(--lab-accent)] stroke-[var(--lab-accent)]'
+            ? 'fill-(--lab-accent) stroke-(--lab-accent)'
             : isActive
-              ? 'fill-[rgba(124,200,124,0.15)] stroke-[var(--lab-accent)]'
-              : 'fill-transparent stroke-[var(--lab-border)]'
+              ? 'fill-[rgba(124,200,124,0.15)] stroke-(--lab-accent)'
+              : 'fill-transparent stroke-(--lab-border)'
         )}
       />
     </svg>
