@@ -1,0 +1,3 @@
+# Store text as LF; check out per OS. Shell scripts stay LF so bash runs them on Windows.
+* text=auto
+*.sh text eol=lf
